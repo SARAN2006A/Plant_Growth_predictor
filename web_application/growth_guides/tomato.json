@@ -1,0 +1,28 @@
+{
+    "plant_name": "Tomato",
+    "scientific_name": "Solanum lycopersicum",
+    "overview": "Tomatoes are a popular warm-season crop. They require full sun, well-drained soil, and consistent watering to produce a healthy harvest.",
+    "image": "https://placehold.co/600x400/5A9A4A/FFFFFF?text=Tomato+Plant",
+    "growth_stages": [
+        {
+            "stage_name": "1. Germination",
+            "duration": "5-10 days",
+            "procedure": "Plant seeds 1/4 inch deep in seed-starting mix. Keep soil moist and warm (75-85°F / 24-29°C). A heat mat can help. Provide bright light as soon as seedlings emerge."
+        },
+        {
+            "stage_name": "2. Seedling & Vegetative",
+            "duration": "25-35 days",
+            "procedure": "Once seedlings have two sets of true leaves, transplant them into larger pots. Fertilize weekly with a balanced liquid fertilizer. Harden off plants by gradually exposing them to outdoor conditions before transplanting."
+        },
+        {
+            "stage_name": "3. Flowering",
+            "duration": "20-30 days",
+            "procedure": "Plants will begin to produce yellow flowers. Consistent watering is crucial. Provide support with stakes or cages to keep plants upright. Switch to a fertilizer high in phosphorus and potassium."
+        },
+        {
+            "stage_name": "4. Fruiting & Harvest",
+            "duration": "20-50 days (after flowering)",
+            "procedure": "Small green tomatoes will appear and grow. Continue consistent watering to prevent blossom-end rot. Harvest fruits when they are fully colored and firm. Check plants daily as ripening accelerates."
+        }
+    ]
+}

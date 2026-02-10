@@ -1,0 +1,12 @@
+{
+    "Bacterial_Spot": {
+        "natural": "Avoid overhead watering to keep leaves dry. Remove and destroy infected plants. Ensure good air circulation by spacing plants properly.",
+        "artificial": "Apply a copper-based bactericide as a preventative spray. Can be mixed with mancozeb for broader protection.",
+        "image": "https://i.imgur.com/S6p4s2v.jpeg"
+    },
+    "Healthy": {
+        "natural": "Maintain consistent watering and good soil drainage. Monitor for common pests like aphids.",
+        "artificial": "No treatment needed. A balanced fertilizer can support healthy growth and fruit production.",
+        "image": "https://i.imgur.com/2g3Y3yT.jpeg"
+    }
+}

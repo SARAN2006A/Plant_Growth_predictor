@@ -1,0 +1,17 @@
+{
+    "apple_scab": {
+        "natural": "Prune and destroy infected leaves and branches. Rake up fallen leaves.",
+        "artificial": "Apply a fungicide containing myclobutanil or captan.",
+        "image": "apple_scab.jpeg"
+    },
+    "cedar_apple_rust": {
+        "natural": "Remove nearby juniper and cedar trees. Prune out rust galls.",
+        "artificial": "Apply a preventative fungicide like myclobutanil.",
+        "image": "cedar_apple_rust.jpeg"
+    },
+    "healthy": {
+        "natural": "Continue to monitor for pests and ensure good air circulation through proper pruning.",
+        "artificial": "No treatment needed. Follow a balanced fertilization program.",
+        "image": "healthy_plant.jpeg"
+    }
+}

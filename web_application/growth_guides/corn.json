@@ -1,0 +1,28 @@
+{
+    "plant_name": "Corn",
+    "scientific_name": "Zea mays",
+    "overview": "Corn is a tall annual grass grown for its edible grains, which are borne on a 'cob'. It is wind-pollinated and should be planted in blocks rather than single rows to ensure full cobs.",
+    "image": "https://placehold.co/600x400/FFC107/FFFFFF?text=Corn",
+    "growth_stages": [
+        {
+            "stage_name": "1. Germination & Emergence",
+            "duration": "5-10 days",
+            "procedure": "Plant seeds directly into warm soil after the last frost. Corn is a heavy feeder, so the soil should be rich in nitrogen and organic matter."
+        },
+        {
+            "stage_name": "2. Vegetative Growth",
+            "duration": "30-50 days",
+            "procedure": "The stalk grows rapidly during this phase. Consistent watering is crucial. Apply a nitrogen-rich fertilizer when the plants are about knee-high."
+        },
+        {
+            "stage_name": "3. Tasseling & Silking (Pollination)",
+            "duration": "7-10 days",
+            "procedure": "The tassel (male flower) emerges from the top, and silks (female parts) emerge from the developing ear. Pollen from the tassel falls onto the silks to pollinate the kernels."
+        },
+        {
+            "stage_name": "4. Grain Fill & Harvest",
+            "duration": "50-60 days after silking",
+            "procedure": "The kernels fill with a milky fluid and mature. Harvest when the silks have turned brown and dry. Pierce a kernel with a fingernail; if the liquid is milky, it's ready."
+        }
+    ]
+}

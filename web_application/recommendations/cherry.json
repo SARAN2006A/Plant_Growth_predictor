@@ -1,0 +1,12 @@
+{
+    "healthy": {
+        "natural": "Protect fruit from birds as it ripens using netting. Ensure deep, infrequent watering to encourage strong roots.",
+        "artificial": "No treatment needed. Apply a balanced fertilizer in early spring before new growth appears.",
+        "image": "https://i.imgur.com/2g3Y3yT.jpeg"
+    },
+    "powdery_mildew": {
+        "natural": "Improve air circulation by pruning dense foliage. Spray with a solution of milk and water (1:9 ratio) or neem oil as a preventative measure.",
+        "artificial": "Apply a fungicide containing sulfur, myclobutanil, or potassium bicarbonate at the first sign of mildew.",
+        "image": "https://i.imgur.com/7b1pTfA.jpeg"
+    }
+}

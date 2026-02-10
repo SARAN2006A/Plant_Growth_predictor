@@ -1,0 +1,11 @@
+{
+  "target_spot": 0,
+  "mosaic_virus": 1,
+  "bacterial_spot": 2,
+  "early_blight": 3,
+  "healthy": 4,
+  "late_blight": 5,
+  "leaf_mold": 6,
+  "septoria_leaf_spot": 7,
+  "spider_mites_two_spotted_spider_mite": 8
+}

@@ -1,0 +1,28 @@
+{
+    "plant_name": "Capsicum",
+    "scientific_name": "Capsicum annuum",
+    "overview": "Capsicum, commonly known as bell peppers or sweet peppers, are warm-season annuals in the nightshade family. They are grown for their crisp, mildly sweet fruits that come in various colors like green, red, yellow, and orange.",
+    "image": "https://placehold.co/600x400/4CAF50/FFFFFF?text=Capsicum",
+    "growth_stages": [
+        {
+            "stage_name": "1. Germination & Seedling",
+            "duration": "7-14 days",
+            "procedure": "Sow seeds indoors 8-10 weeks before the last frost. Keep the soil consistently moist and warm (around 25-29°C or 77-84°F) to ensure good germination."
+        },
+        {
+            "stage_name": "2. Vegetative Growth",
+            "duration": "4-6 weeks after transplanting",
+            "procedure": "Transplant seedlings outdoors after all danger of frost has passed. Choose a sunny location with well-drained soil. Water regularly and provide a balanced fertilizer."
+        },
+        {
+            "stage_name": "3. Flowering",
+            "duration": "2-3 weeks",
+            "procedure": "Small, white, star-shaped flowers will appear. Maintain consistent soil moisture during this period to prevent flowers from dropping off without setting fruit."
+        },
+        {
+            "stage_name": "4. Fruiting & Harvest",
+            "duration": "50-80 days after transplanting",
+            "procedure": "Fruits develop from pollinated flowers. They can be harvested when green and crisp, or left on the plant to ripen to their final color, which makes them sweeter. Regular harvesting encourages more fruit production."
+        }
+    ]
+}

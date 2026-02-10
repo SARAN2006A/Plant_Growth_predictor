@@ -1,0 +1,52 @@
+{
+    "target_spot": {
+        "natural": "Improve air circulation by pruning lower leaves and staking plants. Water at the base to keep foliage dry. Remove and destroy infected leaves promptly.",
+        "artificial": "Apply a preventative fungicide containing chlorothalonil or copper oxychloride, especially during humid weather.",
+        "image": "tomato_target_spot.jpeg"
+    },
+    "mosaic_virus": {
+        "natural": "There is no cure. Remove and destroy infected plants immediately. Disinfect tools and wash hands after handling plants. Control aphids.",
+        "artificial": "No chemical cure exists. Focus on prevention by managing aphid populations with an insecticide like imidacloprid.",
+        "image": "tomato_mosaic_virus.jpeg"
+    },
+    "yellow_leaf_curl_virus": {
+        "natural": "There is no cure. Use yellow sticky traps to monitor and control whiteflies. Remove infected plants immediately.",
+        "artificial": "Use reflective mulch to deter whiteflies. Apply a systemic insecticide like acetamiprid to control the whitefly population.",
+        "image": "tomato_yellow_leaf_curl_virus.jpeg"
+    },
+    "bacterial_spot": {
+        "natural": "Avoid overhead watering and ensure good air circulation. Use certified disease-free seeds and practice crop rotation.",
+        "artificial": "Spray with a copper-based bactericide. Combining it with mancozeb can improve effectiveness.",
+        "image": "tomato_bacterial_spot.jpeg"
+    },
+    "early_blight": {
+        "natural": "Stake plants to improve airflow. Use mulch to prevent fungal spores from splashing onto leaves. Water at the base.",
+        "artificial": "Apply a preventative fungicide containing chlorothalonil or mancozeb before symptoms appear.",
+        "image": "tomato_early_blight.jpeg"
+    },
+    "late_blight": {
+        "natural": "Ensure wide spacing for air circulation. Water in the morning. Remove and bag or burn infected plants immediately.",
+        "artificial": "Apply preventative fungicides like chlorothalonil. If an outbreak occurs, use a targeted fungicide like metalaxyl.",
+        "image": "tomato_late_blight.jpeg"
+    },
+    "leaf_mold": {
+        "natural": "Increase ventilation and reduce humidity. Prune lower leaves to improve airflow. Water early in the day.",
+        "artificial": "Apply a fungicide containing chlorothalonil or a copper-based compound at the first sign of the disease.",
+        "image": "tomato_leaf_mold.jpeg" 
+    },
+    "septoria_leaf_spot": {
+        "natural": "Remove infected lower leaves as soon as they appear. Use mulch as a barrier from the soil. Water at the base of the plant.",
+        "artificial": "Spray with a fungicide containing chlorothalonil or copper. Begin applications when symptoms first appear.",
+        "image": "tomato_septoria_leaf_spot.jpeg"
+    },
+    "spider_mites": {
+        "natural": "Spray plants with a strong jet of water on the underside of leaves. Introduce beneficial insects like predatory mites.",
+        "artificial": "Apply horticultural oil or an insecticidal soap, ensuring complete coverage. For severe infestations, use a miticide like abamectin.",
+        "image": "tomato_spider_mites.jpeg"
+    },
+    "healthy": {
+        "natural": "Continue regular monitoring and consistent watering. Prune suckers to improve air circulation.",
+        "artificial": "No treatment needed. A balanced fertilizer (low N, high P/K) will promote fruiting.",
+        "image": "healthy_plant.jpeg" 
+    }
+}

@@ -1,0 +1,47 @@
+<!-- Location: web_application/templates/growth_predictor.html -->
+{% extends "base_app.html" %}
+{% block title %}Growth Stage Predictor{% endblock %}
+{% block content %}
+<div class="max-w-4xl mx-auto bg-gray-800 p-8 rounded-lg shadow-2xl">
+    <h2 class="text-3xl font-bold text-center text-green-400 mb-8">Growth Stage Predictor</h2>
+    
+    <form method="POST" class="space-y-6">
+        <div>
+            <label for="plant_type" class="block text-lg font-bold text-gray-300 mb-2">1. Select Plant Type</label>
+            <select id="plant_type" name="plant_type" class="w-full px-3 py-2 bg-gray-700 border border-gray-600 rounded-lg text-white focus:outline-none focus:ring-2 focus:ring-green-500">
+                {% for plant in plants %}
+                    <option value="{{ plant }}">{{ plant.title() }}</option>
+                {% endfor %}
+            </select>
+        </div>
+
+        <div>
+            <label for="sowing_date" class="block text-lg font-bold text-gray-300 mb-2">2. Enter Sowing Date</label>
+            <input type="date" id="sowing_date" name="sowing_date" class="w-full px-3 py-2 bg-gray-700 border border-gray-600 rounded-lg text-white" required>
+        </div>
+
+        <div class="text-center pt-4">
+            <button type="submit" class="bg-green-600 text-white font-bold py-3 px-8 rounded-lg text-lg hover:bg-green-700 transition duration-300">
+                Predict Stage
+            </button>
+        </div>
+    </form>
+
+    <!-- This section is hidden until a prediction is made -->
+    {% if results %}
+    <div class="mt-12 border-t-2 border-gray-700 pt-8">
+        <h3 class="text-2xl font-bold text-center text-green-400 mb-6">Prediction Result</h3>
+        <div class="bg-gray-700/50 p-6 rounded-lg text-center">
+            <p class="font-bold text-gray-400">Plant Type:</p>
+            <p class="text-xl font-semibold text-white mb-4">{{ results.plant_name }}</p>
+            
+            <p class="font-bold text-gray-400">Estimated Growth Stage:</p>
+            <p class="text-2xl font-bold text-green-400 mb-4">{{ results.stage }}</p>
+
+            <p class="font-bold text-gray-400">Days Since Sowing:</p>
+            <p class="text-xl font-semibold text-white">{{ results.days }} days</p>
+        </div>
+    </div>
+    {% endif %}
+</div>
+{% endblock %}

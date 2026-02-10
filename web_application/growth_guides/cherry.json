@@ -1,0 +1,28 @@
+{
+    "plant_name": "Cherry",
+    "scientific_name": "Prunus avium",
+    "overview": "Cherry trees are deciduous fruit trees prized for their beautiful spring blossoms and delicious fruit. They require a period of winter chill to set fruit and prefer full sun and well-drained soil.",
+    "image": "https://placehold.co/600x400/D32F2F/FFFFFF?text=Cherry+Tree",
+    "growth_stages": [
+        {
+            "stage_name": "1. Dormancy (Winter)",
+            "duration": "3-4 months",
+            "procedure": "The tree is at rest. This is the best time for pruning to establish a strong structure, remove dead or diseased wood, and improve air circulation."
+        },
+        {
+            "stage_name": "2. Bud Break & Flowering (Spring)",
+            "duration": "2-3 weeks",
+            "procedure": "As weather warms, buds swell and burst into white or pink blossoms. This is a critical time to protect the tree from late frosts, which can damage the flowers."
+        },
+        {
+            "stage_name": "3. Fruit Set & Development (Spring/Summer)",
+            "duration": "60-80 days",
+            "procedure": "After pollination, small green cherries form. Ensure the tree receives consistent water. It's often necessary to cover the tree with netting to protect the developing fruit from birds."
+        },
+        {
+            "stage_name": "4. Ripening & Harvest (Summer)",
+            "duration": "2-3 weeks",
+            "procedure": "The cherries swell, develop sugars, and change to their mature color (typically deep red). Harvest when the fruit is firm, fully colored, and easily detaches from the stem."
+        }
+    ]
+}

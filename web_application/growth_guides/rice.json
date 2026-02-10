@@ -1,0 +1,28 @@
+{
+    "plant_name": "Rice",
+    "scientific_name": "Oryza sativa",
+    "overview": "Rice is a cereal grain that is a staple food for a large part of the world's population. It is a semi-aquatic plant, most often cultivated in flooded fields known as paddies.",
+    "image": "https://placehold.co/600x400/AED581/FFFFFF?text=Rice+Paddy",
+    "growth_stages": [
+        {
+            "stage_name": "1. Germination & Seedling",
+            "duration": "15-30 days",
+            "procedure": "Seeds are typically sown in a dense nursery bed. When the seedlings reach a certain height, they are carefully uprooted and transplanted into the main, flooded paddy field."
+        },
+        {
+            "stage_name": "2. Tillering (Vegetative Stage)",
+            "duration": "30-50 days",
+            "procedure": "The plant produces numerous additional stems, known as tillers, from its base. The number of tillers determines the potential number of panicles (grain heads)."
+        },
+        {
+            "stage_name": "3. Panicle Initiation & Flowering",
+            "duration": "30-35 days",
+            "procedure": "The panicle, which will hold the rice grains, develops within the stem and then emerges. The plant flowers, a process that is essential for pollination."
+        },
+        {
+            "stage_name": "4. Ripening & Harvest",
+            "duration": "25-35 days",
+            "procedure": "After pollination, the grains fill with a milky substance that gradually hardens. The paddy is drained before harvest. The rice is harvested when the grains are golden-yellow and hard."
+        }
+    ]
+}

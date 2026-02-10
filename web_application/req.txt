@@ -1,0 +1,15 @@
+# Core Flask and Web App Libraries
+Flask
+Flask-Login
+Flask-SQLAlchemy
+werkzeug
+
+# AI and Machine Learning Libraries
+ultralytics
+tensorflow
+opencv-python
+Pillow
+numpy
+
+groq
+python-dotenv

@@ -1,0 +1,27 @@
+{
+    "leaf_blight": {
+        "natural": "Plant resistant hybrids. Practice crop rotation and till the soil to bury infected residue after harvest.",
+        "artificial": "Apply a foliar fungicide containing propiconazole or azoxystrobin, especially if the disease appears before tasseling.",
+        "image": "https://i.imgur.com/UdyT2bO.jpeg"
+    },
+    "leaf_spot": {
+        "natural": "Use resistant hybrids and manage crop residue by tilling. Crop rotation helps break the disease cycle.",
+        "artificial": "Apply a fungicide like mancozeb or chlorothalonil if the disease is severe and weather conditions are favorable for spread.",
+        "image": "https://i.imgur.com/UtA6a7y.jpeg"
+    },
+    "rust": {
+        "natural": "Plant rust-resistant hybrids. Ensure good air circulation and avoid overly dense planting.",
+        "artificial": "Apply a foliar fungicide such as propiconazole or pyraclostrobin if rust appears early on susceptible varieties.",
+        "image": "https://i.imgur.com/UdyT2bO.jpeg"
+    },
+    "streak_virus": {
+        "natural": "Plant virus-resistant maize varieties. Control the leafhopper vector by removing weed hosts from around the field.",
+        "artificial": "Use systemic insecticides like imidacloprid as a seed treatment to protect young plants from leafhoppers.",
+        "image": "https://i.imgur.com/uR6G8w7.jpeg"
+    },
+    "healthy": {
+        "natural": "Ensure the crop is free of weeds, which compete for nutrients. Monitor water needs, especially during tasseling.",
+        "artificial": "No treatment needed. Apply nitrogen fertilizer according to the plant's growth stage.",
+        "image": "https://i.imgur.com/2g3Y3yT.jpeg"
+    }
+}

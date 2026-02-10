@@ -1,0 +1,70 @@
+<!-- Location: web_application/templates/predict_leaf.html -->
+{% extends "base_app.html" %}
+{% block title %}Analyze Single Leaf{% endblock %}
+{% block content %}
+<div class="max-w-4xl mx-auto bg-gray-800 p-8 rounded-lg shadow-2xl">
+    <h2 class="text-3xl font-bold text-center text-green-400 mb-8">Single Leaf Analyzer</h2>
+    
+    <form method="POST" enctype="multipart/form-data" class="space-y-6">
+        <!-- (Drag and Drop UI and Script are the same) -->
+        <div>
+            <label class="block text-lg font-bold text-gray-300 mb-2">Upload Leaf Image</label>
+            <div id="drop-zone" class="flex justify-center items-center w-full h-64 border-2 border-dashed border-gray-600 rounded-lg cursor-pointer bg-gray-700/50 hover:bg-gray-700">
+                <div class="text-center">
+                    <svg class="mx-auto h-12 w-12 text-gray-500" stroke="currentColor" fill="none" viewBox="0 0 48 48" aria-hidden="true"><path d="M28 8H12a4 4 0 00-4 4v20m32-12v8m0 0v8a4 4 0 01-4 4H12a4 4 0 01-4-4v-4m32-4l-3.172-3.172a4 4 0 00-5.656 0L28 28M8 32l9.172-9.172a4 4 0 015.656 0L28 28m0 0l4 4m4-24h8m-4-4v8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+                    <p class="mt-2 text-sm text-gray-400"><span class="font-semibold text-green-400">Click to upload</span> or drag and drop</p>
+                    <p id="file-name" class="text-xs text-gray-500 mt-1"></p>
+                    <div id="image-preview" class="mt-4"></div>
+                </div>
+            </div>
+            <input type="file" name="file" id="file-input" class="hidden" required>
+        </div>
+        <div class="text-center pt-4">
+            <button type="submit" class="bg-green-600 text-white font-bold py-3 px-8 rounded-lg text-lg hover:bg-green-700">Predict</button>
+        </div>
+    </form>
+
+    {% if prediction_data %}
+    <div class="mt-12 border-t-2 border-gray-700 pt-8">
+        <h3 class="text-2xl font-bold text-center text-green-400 mb-6">Prediction Result</h3>
+        <div class="flex flex-col md:flex-row items-center md:items-start gap-8 mb-8">
+            <div class="w-full md:w-1/2 text-center">
+                <p class="font-bold text-gray-400 mb-2">Uploaded Leaf</p>
+                <img src="{{ url_for('static', filename='uploads/' + prediction_data.filename) }}" alt="Uploaded Leaf" class="rounded-lg shadow-md mx-auto max-h-80">
+            </div>
+            <div class="w-full md:w-1/2 bg-gray-700/50 p-6 rounded-lg">
+                <div class="mb-4">
+                    <p class="font-bold text-gray-400">Predicted Condition:</p>
+                    <p class="text-xl font-semibold text-green-400">{{ prediction_data.condition }}</p>
+                </div>
+                <div>
+                    <p class="font-bold text-gray-400">Confidence:</p>
+                    <p class="text-xl font-semibold text-white">{{ "%.2f"|format(prediction_data.confidence) }}%</p>
+                </div>
+            </div>
+        </div>
+        
+        <!-- === NEW RECOMMENDATION SECTION === -->
+         {% if prediction_data.recommendation %}
+        <div>
+            <h4 class="text-xl font-bold text-center text-green-400 mb-4">Treatment Recommendations</h4>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="bg-gray-700/50 p-4 rounded-lg border border-gray-600">
+                    <h5 class="font-bold text-lg text-green-400 mb-2">🌿 Natural / Organic</h5>
+                    <p class="text-sm text-gray-300">{{ prediction_data.recommendation.natural }}</p>
+                </div>
+                <div class="bg-gray-700/50 p-4 rounded-lg border border-gray-600">
+                    <h5 class="font-bold text-lg text-green-400 mb-2">🧪 Artificial / Chemical</h5>
+                    <p class="text-sm text-gray-300 mb-4">{{ prediction_data.recommendation.artificial }}</p>
+                </div>
+            </div>
+        </div>
+        {% endif %}
+    </div>
+    {% endif %}
+</div>
+<script>
+    // (The drag-and-drop JavaScript is the same as before)
+    const dropZone=document.getElementById("drop-zone"),fileInput=document.getElementById("file-input"),fileNameDisplay=document.getElementById("file-name"),imagePreview=document.getElementById("image-preview");dropZone.addEventListener("click",()=>fileInput.click()),dropZone.addEventListener("dragover",e=>{e.preventDefault(),dropZone.classList.add("border-green-500","bg-gray-700")}),dropZone.addEventListener("dragleave",e=>{e.preventDefault(),dropZone.classList.remove("border-green-500","bg-gray-700")}),dropZone.addEventListener("drop",e=>{e.preventDefault(),dropZone.classList.remove("border-green-500","bg-gray-700"),e.dataTransfer.files.length&&(fileInput.files=e.dataTransfer.files,handleFiles(e.dataTransfer.files))}),fileInput.addEventListener("change",()=>handleFiles(fileInput.files));function handleFiles(e){if(e.length){const t=e[0];fileNameDisplay.textContent=t.name,t.type.startsWith("image/")?((new FileReader).onload=function(e){imagePreview.innerHTML=`<img src="${e.target.result}" class="max-h-24 mx-auto rounded-lg">`}).readAsDataURL(t):imagePreview.innerHTML=""}}
+</script>
+{% endblock %}

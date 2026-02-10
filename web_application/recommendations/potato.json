@@ -1,0 +1,17 @@
+{
+    "early_blight": {
+        "natural": "Rotate crops with non-susceptible plants. Remove and destroy infected leaves and vines. Keep foliage dry by watering at the base.",
+        "artificial": "Apply a preventative fungicide containing chlorothalonil or mancozeb before symptoms appear, especially in humid weather.",
+        "image": "https://i.imgur.com/UtA6a7y.jpeg"
+    },
+    "late_blight": {
+        "natural": "Plant certified disease-free seed potatoes. Ensure good air circulation. Destroy all volunteer potato plants and infected debris.",
+        "artificial": "Apply preventative fungicides like chlorothalonil. If infection occurs, use targeted fungicides like metalaxyl.",
+        "image": "https://i.imgur.com/I7eN3XQ.jpeg"
+    },
+    "healthy": {
+        "natural": "Continue hilling soil up around the base of the plant to protect tubers from sunlight. Monitor for potato beetles.",
+        "artificial": "No treatment needed. Ensure balanced fertilization, avoiding excess nitrogen.",
+        "image": "https://i.imgur.com/2g3Y3yT.jpeg"
+    }
+}

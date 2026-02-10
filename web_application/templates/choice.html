@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% block title %}Choose Analysis{% endblock %}
+{% block content %}
+<div class="text-center">
+    <h1 class="text-4xl font-bold text-gray-800 mb-8">How would you like to analyze your plant?</h1>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+        <!-- Option 1: Full Plant -->
+        <a href="{{ url_for('main.predict_full_plant') }}" class="block p-8 bg-white rounded-lg shadow-lg hover:shadow-2xl transition-shadow">
+            <h2 class="text-2xl font-bold text-green-700 mb-2">Analyze a Full Plant</h2>
+            <p class="text-gray-600">Upload an image of the entire plant for a detailed, leaf-by-leaf analysis.</p>
+        </a>
+        <!-- Option 2: Single Leaf -->
+        <a href="{{ url_for('main.predict_leaf') }}" class="block p-8 bg-white rounded-lg shadow-lg hover:shadow-2xl transition-shadow">
+            <h2 class="text-2xl font-bold text-green-700 mb-2">Analyze a Single Leaf</h2>
+            <p class="text-gray-600">Upload a photo of a single leaf for a quick and simple diagnosis.</p>
+        </a>
+    </div>
+</div>
+{% endblock %}

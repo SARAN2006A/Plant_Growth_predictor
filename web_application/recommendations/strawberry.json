@@ -1,0 +1,12 @@
+{
+    "leaf_scorch": {
+        "natural": "Ensure good air circulation and plant in well-drained soil. Remove and destroy infected leaves. Use mulch to prevent spore splashing.",
+        "artificial": "Apply a preventative fungicide containing captan or myclobutanil, especially during periods of wet weather.",
+        "image": "https://i.imgur.com/example_captan.jpg"
+    },
+    "healthy": {
+        "natural": "Keep beds weed-free. Renovate strawberry beds after harvest to encourage vigorous new growth for next season.",
+        "artificial": "No treatment needed. Apply a balanced fertilizer after renovation is complete.",
+        "image": "https://i.imgur.com/2g3Y3yT.jpeg"
+    }
+}

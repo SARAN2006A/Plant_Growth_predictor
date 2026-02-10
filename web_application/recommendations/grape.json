@@ -1,0 +1,22 @@
+{
+    "black_rot": {
+        "natural": "Prune vines during dormancy to improve air circulation. Remove and destroy all mummified berries and infected canes. Keep the vineyard floor clean.",
+        "artificial": "Apply a preventative fungicide program starting from early shoot growth. Sprays containing mancozeb or captan are effective.",
+        "image": "https://i.imgur.com/UtA6a7y.jpeg"
+    },
+    "esca_(black_measles)": {
+        "natural": "There is no cure. Prune out and destroy symptomatic canes well below the infection. Avoid heavy pruning in winter, which creates large wounds.",
+        "artificial": "No effective chemical cure exists. Management relies on surgical removal of infected parts of the vine.",
+        "image": "https://i.imgur.com/no_cure.png"
+    },
+    "leaf_blight_(isariopsis_leaf_spot)": {
+        "natural": "Improve air circulation through proper pruning and canopy management. Rake and destroy fallen leaves.",
+        "artificial": "Fungicide sprays used for other diseases like black rot (e.g., mancozeb) will also control leaf blight.",
+        "image": "https://i.imgur.com/UtA6a7y.jpeg"
+    },
+    "healthy": {
+        "natural": "Continue with proper canopy management and pruning. Monitor for common pests like grape berry moths and Japanese beetles.",
+        "artificial": "No treatment needed. Follow a soil test-based fertilization program.",
+        "image": "https://i.imgur.com/2g3Y3yT.jpeg"
+    }
+}

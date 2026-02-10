@@ -1,0 +1,12 @@
+{
+    "bacterial_spot": {
+        "natural": "Plant resistant varieties. Prune trees to promote good air circulation. Avoid nitrogen-heavy fertilizers which encourage susceptible new growth.",
+        "artificial": "Apply preventative copper-based bactericide sprays during the dormant season and early spring.",
+        "image": "https://i.imgur.com/S6p4s2v.jpeg"
+    },
+    "healthy": {
+        "natural": "Prune trees annually during dormancy to maintain an open shape for good light and air penetration. Thin fruit to get larger, higher-quality peaches.",
+        "artificial": "No treatment needed. Apply a balanced fertilizer in the spring.",
+        "image": "https://i.imgur.com/2g3Y3yT.jpeg"
+    }
+}

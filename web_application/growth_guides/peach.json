@@ -1,0 +1,28 @@
+{
+    "plant_name": "Peach",
+    "scientific_name": "Prunus persica",
+    "overview": "Peach trees are deciduous trees that produce juicy stone fruits. They thrive in warm climates with a winter chilling period and require full sun and excellent drainage.",
+    "image": "https://placehold.co/600x400/FF9800/FFFFFF?text=Peach+Tree",
+    "growth_stages": [
+        {
+            "stage_name": "1. Dormancy (Winter)",
+            "duration": "3-4 months",
+            "procedure": "The tree is leafless and at rest. Prune to create an open, vase-like shape. This allows sunlight and air to reach all parts of the tree, which reduces disease and helps ripen fruit."
+        },
+        {
+            "stage_name": "2. Flowering (Spring)",
+            "duration": "2-3 weeks",
+            "procedure": "Beautiful pink flowers emerge before the leaves. These flowers are vulnerable to late frosts, so protection may be needed in some climates."
+        },
+        {
+            "stage_name": "3. Fruit Set & Thinning (Spring)",
+            "duration": "4-6 weeks after flowering",
+            "procedure": "Tiny green peaches form from pollinated flowers. It is essential to thin the fruit, leaving one peach every 6-8 inches along a branch. This results in much larger, higher-quality fruit."
+        },
+        {
+            "stage_name": "4. Fruit Ripening & Harvest (Summer)",
+            "duration": "90-150 days from bloom",
+            "procedure": "Peaches swell to their full size, developing color and sweetness. Harvest when the fruit feels slightly soft to the touch and separates easily from the branch with a gentle twist."
+        }
+    ]
+}

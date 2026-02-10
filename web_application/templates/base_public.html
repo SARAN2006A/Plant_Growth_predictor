@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %} Virual Plant Growth Predictor{% endblock %}</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+        // Set theme on initial load to prevent flash of wrong theme
+        if (localStorage.getItem('theme') === 'dark' || (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+            document.documentElement.classList.add('dark');
+        } else {
+            document.documentElement.classList.remove('dark');
+        }
+    </script>
+    <style>
+        body { font-family: 'Poppins', sans-serif; }
+        /* Hide sun icon in dark mode, and moon icon in light mode */
+        .dark .light-mode-icon { display: block; }
+        .dark .dark-mode-icon { display: none; }
+        .light-mode-icon { display: none; }
+        .dark-mode-icon { display: block; }
+    </style>
+</head>
+<body class="bg-white dark:bg-gray-900 text-gray-800 dark:text-gray-200 transition-colors duration-300">
+    <!-- Top Navigation Bar -->
+    <nav class="bg-white/80 dark:bg-gray-800/80 backdrop-blur-sm shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-6 py-3 flex justify-between items-center">
+            <a class="font-bold text-2xl text-green-600 dark:text-green-400" href="/">🌱  Virual Plant Growth Predictor</a>
+            <div class="flex space-x-4 items-center">
+                {% if current_user.is_authenticated %}
+                    <a href="{{ url_for('main.index') }}" class="px-3 py-2 rounded-md hover:bg-gray-200 dark:hover:bg-gray-700 font-semibold">Home</a>
+                    <a href="{{ url_for('main.dashboard') }}" class="px-3 py-2 rounded-md hover:bg-gray-200 dark:hover:bg-gray-700">Dashboard</a>
+                    <a href="{{ url_for('auth.logout') }}" class="px-3 py-2 rounded-md hover:bg-gray-200 dark:hover:bg-gray-700">Logout</a>
+                {% else %}
+                    <a href="{{ url_for('auth.login') }}" class="px-3 py-2 rounded-md hover:bg-gray-200 dark:hover:bg-gray-700">Login</a>
+                    <a href="{{ url_for('auth.signup') }}" class="px-3 py-2 bg-green-600 text-white rounded-md hover:bg-green-700">Sign Up</a>
+                {% endif %}
+                
+            </div>
+        </div>
+    </nav>
+    <div class="min-h-[calc(100vh-200px)]">
+        <main class="container mx-auto px-6 py-8">
+            {% block content %}{% endblock %}
+        </main>
+    </div>
+    <!-- Footer -->
+    <footer class="bg-gray-100 dark:bg-gray-800 border-t border-gray-200 dark:border-gray-700 mt-12 py-8">
+        <div class="container mx-auto px-6 text-center text-gray-600 dark:text-gray-400">
+            <h3 class="text-lg font-semibold text-gray-800 dark:text-white mb-2">About the Project</h3>
+            <p class="max-w-3xl mx-auto text-sm mb-4">This application leverages a two-stage deep learning pipeline to provide real-time plant disease diagnosis.</p>
+            <h3 class="text-lg font-semibold text-gray-800 dark:text-white mb-2">About Us</h3>
+            <p class="text-sm">Developed by Arikrishnan , Saran , Harish , Yuvaraj</p>
+            <p class="text-xs mt-4">It may make mistakes</p>
+        </div>
+    </footer>
+    <script>
+        const themeToggle = document.getElementById('theme-toggle');
+        const html = document.documentElement;
+        themeToggle.addEventListener('click', () => {
+            html.classList.toggle('dark');
+            localStorage.setItem('theme', html.classList.contains('dark') ? 'dark' : 'light');
+        });
+    </script>
+    {% block extra_js %}{% endblock %}
+</body>
+</html>

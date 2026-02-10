@@ -1,0 +1,28 @@
+{
+    "plant_name": "Apple",
+    "scientific_name": "Malus domestica",
+    "overview": "Apple trees are deciduous trees that require a cold winter period (chilling hours) to produce fruit. They are typically grafted onto rootstock, which controls the tree's final size.",
+    "image": "https://placehold.co/600x400/C14D4D/FFFFFF?text=Apple+Tree",
+    "growth_stages": [
+        {
+            "stage_name": "1. Dormancy (Winter)",
+            "duration": "3-4 months",
+            "procedure": "The tree is at rest. This is the ideal time for structural pruning. Remove any dead, diseased, or crossing branches to create an open, vase-like shape for good air circulation."
+        },
+        {
+            "stage_name": "2. Bud Break & Flowering (Spring)",
+            "duration": "3-4 weeks",
+            "procedure": "As temperatures rise, buds swell and open into pink or white flowers. This is a critical time to protect against frost and to begin preventative sprays for diseases like Apple Scab."
+        },
+        {
+            "stage_name": "3. Fruit Set (Spring)",
+            "duration": "2-4 weeks after flowering",
+            "procedure": "Pollinated flowers will begin to form tiny 'fruitlets'. Many of these will drop naturally. It is often necessary to 'thin' the remaining fruit, leaving one apple per cluster, to ensure large, high-quality fruit."
+        },
+        {
+            "stage_name": "4. Fruit Growth & Harvest (Summer/Fall)",
+            "duration": "100-200 days (varies by variety)",
+            "procedure": "The apples grow in size and develop sugars. Maintain consistent watering. Monitor for pests. Harvest when the fruit is fully colored and detaches easily from the tree."
+        }
+    ]
+}

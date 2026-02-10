@@ -1,0 +1,28 @@
+{
+    "plant_name": "Grape",
+    "scientific_name": "Vitis vinifera",
+    "overview": "Grapes grow on perennial vines that require a sturdy support structure like a trellis or arbor. They need full sun and good air circulation to thrive and produce high-quality fruit.",
+    "image": "https://placehold.co/600x400/7B1FA2/FFFFFF?text=Grape+Vine",
+    "growth_stages": [
+        {
+            "stage_name": "1. Dormancy (Winter)",
+            "duration": "3-4 months",
+            "procedure": "The vine is dormant. This is the most important time for pruning. Remove up to 90% of the previous season's growth to control the vine's size and focus its energy on producing quality fruit."
+        },
+        {
+            "stage_name": "2. Bud Break & Shoot Growth (Spring)",
+            "duration": "4-8 weeks",
+            "procedure": "As temperatures rise, buds swell and new shoots begin to grow. These shoots will bear this season's leaves and fruit clusters."
+        },
+        {
+            "stage_name": "3. Flowering & Fruit Set (Late Spring)",
+            "duration": "2-3 weeks",
+            "procedure": "Tiny flowers form in clusters. Grapes are typically self-pollinating. After pollination, small, hard green berries will form."
+        },
+        {
+            "stage_name": "4. Veraison & Harvest (Summer/Fall)",
+            "duration": "60-100 days",
+            "procedure": "Veraison is the stage when the berries begin to change color and soften. Sugars increase and acids decrease. Harvest when the grapes have reached the desired flavor and sweetness."
+        }
+    ]
+}

@@ -1,0 +1,17 @@
+{% extends "base_app.html" %}
+{% block title %}Plant Growth Guides{% endblock %}
+{% block content %}
+<h1 class="text-4xl font-bold text-white mb-8">Plant Growth Guides</h1>
+<p class="text-lg text-gray-400 mb-6">Select a plant to learn about its growth stages and care procedures from seed to harvest.</p>
+
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+    {% for guide in guides %}
+    <a href="{{ url_for('main.guide_detail', plant_name=guide.key) }}" class="block p-8 bg-gray-800 rounded-lg shadow-lg border-2 border-gray-700 hover:border-green-500 hover:shadow-green-500/20 transition-all duration-300 transform hover:-translate-y-1">
+        <h2 class="text-2xl font-bold text-green-400 mb-2">{{ guide.name }}</h2>
+        <p class="text-gray-400">View the complete growth and care guide.</p>
+    </a>
+    {% else %}
+    <p class="text-gray-500">No plant guides are available yet.</p>
+    {% endfor %}
+</div>
+{% endblock %}

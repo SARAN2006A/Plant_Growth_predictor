@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}App - Virual Plant Growth Predictor{% endblock %}</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+        // Set theme on initial load to prevent flash of wrong theme
+        if (localStorage.getItem('theme') === 'dark' || (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+            document.documentElement.classList.add('dark');
+        } else {
+            document.documentElement.classList.remove('dark');
+        }
+    </script>
+    <style>
+        body { font-family: 'Poppins', sans-serif; }
+        .light-mode-icon { display: none; }
+        .dark .dark-mode-icon { display: none; }
+        .dark .light-mode-icon { display: block; }
+    </style>
+</head>
+<body class="bg-white dark:bg-gray-900 text-gray-800 dark:text-gray-200 transition-colors duration-300">
+    <div class="relative min-h-screen">
+        <!-- Overlay for closing sidebar -->
+        <div id="sidebar-overlay" class="fixed inset-0 bg-black bg-opacity-50 z-30 hidden"></div>
+
+        <!-- Sidebar (hidden by default) -->
+        <aside id="sidebar" class="bg-gray-50 dark:bg-gray-800 text-gray-600 dark:text-gray-300 w-64 space-y-6 py-7 px-2 fixed inset-y-0 left-0 transform -translate-x-full transition duration-300 ease-in-out z-40 shadow-lg">
+            <h2 class="text-2xl font-bold text-green-600 dark:text-green-400 px-4">Tools</h2>
+            <nav>
+                <a href="{{ url_for('main.predict_leaf') }}" class="flex items-center py-2.5 px-4 rounded transition duration-200 hover:bg-green-200 dark:hover:bg-gray-700">Single Leaf Analysis</a>
+                <a href="{{ url_for('main.guides') }}" class="flex items-center py-2.5 px-4 rounded transition duration-200 hover:bg-green-200 dark:hover:bg-gray-700">Growth Guides</a>
+                <a href="{{ url_for('main.growth_predictor') }}" class="flex items-center py-2.5 px-4 rounded transition duration-200 hover:bg-green-200 dark:hover:bg-gray-700">Growth Predictor</a>
+                <a href="{{ url_for('main.predict_full_plant') }}" class="flex items-center py-2.5 px-4 rounded transition duration-200 hover:bg-green-200 dark:hover:bg-gray-700">Full Plant Analysis</a>
+                <a href="{{ url_for('main.assistant') }}" class="flex items-center py-2.5 px-4 rounded transition duration-200 hover:bg-green-200 dark:hover:bg-gray-700">AI Assistant</a>
+            </nav>
+        </aside>
+
+        <!-- Main content area -->
+        <div class="flex-1 flex flex-col">
+            <!-- Top Navigation Bar -->
+            <nav class="bg-white/80 dark:bg-gray-800/80 backdrop-blur-sm shadow-md sticky top-0 z-20">
+                <div class="container mx-auto px-6 py-3 flex justify-between items-center">
+                    <div class="flex items-center space-x-4">
+                        <!-- Hamburger Menu Button -->
+                        <button id="menu-button" class="p-2 rounded-md text-gray-600 dark:text-gray-300">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+                        </button>
+                        <a class="font-bold text-xl text-green-600 dark:text-green-400 hidden sm:block" href="/">🌱  Virual Plant Growth Predictor</a>
+                    </div>
+                    <div class="flex space-x-4 items-center">
+                        <a href="{{ url_for('main.index') }}" class="px-3 py-2 rounded-md hover:bg-gray-200 dark:hover:bg-gray-700 font-semibold hidden md:block">Home</a>
+                        <a href="{{ url_for('main.dashboard') }}" class="px-3 py-2 rounded-md hover:bg-gray-200 dark:hover:bg-gray-700 hidden md:block">Dashboard</a>
+                        <a href="{{ url_for('auth.logout') }}" class="px-3 py-2 rounded-md hover:bg-gray-200 dark:hover:bg-gray-700 hidden md:block">Logout</a>
+                        
+                    </div>
+                </div>
+            </nav>
+            <main class="container mx-auto px-6 py-8">
+                {% block content %}{% endblock %}
+            </main>
+        </div>
+    </div>
+
+    <!-- === IMPROVED JAVASCRIPT === -->
+    <script>
+        const menuBtn = document.getElementById('menu-button');
+        const sidebar = document.getElementById('sidebar');
+        const overlay = document.getElementById('sidebar-overlay');
+
+        function openSidebar() {
+            sidebar.classList.remove('-translate-x-full');
+            overlay.classList.remove('hidden');
+        }
+
+        function closeSidebar() {
+            sidebar.classList.add('-translate-x-full');
+            overlay.classList.add('hidden');
+        }
+
+        if (menuBtn) {
+            menuBtn.addEventListener('click', openSidebar);
+        }
+        if (overlay) {
+            overlay.addEventListener('click', closeSidebar);
+        }
+        
+        // --- (Theme toggle logic is the same) ---
+        const themeToggle = document.getElementById('theme-toggle');
+        const html = document.documentElement;
+        if(themeToggle) {
+            themeToggle.addEventListener('click', () => {
+                html.classList.toggle('dark');
+                localStorage.setItem('theme', html.classList.contains('dark') ? 'dark' : 'light');
+            });
+        }
+    </script>
+    {% block extra_js %}{% endblock %}
+</body>
+</html>

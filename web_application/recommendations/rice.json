@@ -1,0 +1,32 @@
+{
+    "bacterial_leaf_blight": {
+        "natural": "Plant resistant varieties. Avoid excessive nitrogen fertilizer. Ensure proper spacing for good air circulation.",
+        "artificial": "Apply a copper-based bactericide at the first sign of symptoms to slow the spread of the disease.",
+        "image": "https://i.imgur.com/S6p4s2v.jpeg"
+    },
+    "brown_spot": {
+        "natural": "Improve soil fertility, especially with potassium and silica. Use certified disease-free seeds. Maintain proper water levels.",
+        "artificial": "Use a seed treatment with a fungicide like iprodione. Foliar sprays of propiconazole can be effective.",
+        "image": "https://i.imgur.com/UdyT2bO.jpeg"
+    },
+    "leaf_blast": {
+        "natural": "Plant blast-resistant varieties. Manage water levels carefully and avoid excessive nitrogen fertilizer.",
+        "artificial": "Apply a systemic fungicide containing tricyclazole or azoxystrobin as a preventative measure in susceptible varieties.",
+        "image": "https://i.imgur.com/V7w7O8r.jpeg"
+    },
+    "leaf_scald": {
+        "natural": "Avoid excessive nitrogen application. Remove infected plant debris. Plant tolerant varieties if available.",
+        "artificial": "Apply a foliar fungicide containing propiconazole at the booting stage if the disease is severe.",
+        "image": "https://i.imgur.com/UdyT2bO.jpeg"
+    },
+    "narrow_brown_spot": {
+        "natural": "Ensure the soil has adequate potassium. Plant resistant varieties. Practice good field sanitation after harvest.",
+        "artificial": "Apply a fungicide mixture of azoxystrobin and propiconazole if the disease pressure is high.",
+        "image": "https://i.imgur.com/V7w7O8r.jpeg"
+    },
+    "healthy": {
+        "natural": "Maintain a consistent water level in the paddy. Monitor for pests like stem borers and leafhoppers.",
+        "artificial": "No treatment needed. Apply fertilizer as per the recommended schedule for your rice variety.",
+        "image": "https://i.imgur.com/2g3Y3yT.jpeg"
+    }
+}

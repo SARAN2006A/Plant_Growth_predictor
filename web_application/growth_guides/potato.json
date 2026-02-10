@@ -1,0 +1,28 @@
+{
+    "plant_name": "Potato",
+    "scientific_name": "Solanum tuberosum",
+    "overview": "The potato is a starchy tuber from the nightshade family. The plant produces edible tubers that form on underground stems called stolons. They prefer cool weather and loose, well-drained soil.",
+    "image": "https://placehold.co/600x400/8D6E63/FFFFFF?text=Potato+Plant",
+    "growth_stages": [
+        {
+            "stage_name": "1. Sprouting & Planting",
+            "duration": "2-4 weeks",
+            "procedure": "Plant 'seed potatoes' (small tubers with at least one 'eye') in trenches or hills about 4-6 inches deep once the soil has warmed."
+        },
+        {
+            "stage_name": "2. Vegetative Growth & Hilling",
+            "duration": "30-60 days",
+            "procedure": "Green shoots emerge and grow into bushy plants. When the plant is about 8 inches tall, 'hill' the soil up around the base of the plant. Repeat this process a few times as the plant grows to keep the developing tubers covered."
+        },
+        {
+            "stage_name": "3. Flowering & Tuber Formation",
+            "duration": "2-3 weeks",
+            "procedure": "The plant will produce flowers. At the same time, the tips of the underground stolons begin to swell and form new tubers."
+        },
+        {
+            "stage_name": "4. Tuber Bulking & Harvest",
+            "duration": "30-60 days",
+            "procedure": "The tubers expand rapidly. For 'new potatoes', you can harvest 2-3 weeks after the plant stops flowering. For mature storage potatoes, wait until the plant's foliage has turned yellow and died back."
+        }
+    ]
+}
