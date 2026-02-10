@@ -20,29 +20,6 @@ A comprehensive web application for predicting plant diseases and monitoring pla
 - **Database**: SQLAlchemy (ORM)
 - **Authentication**: Flask-Login
 
-## Project Structure
-
-```
-Plant_Growth_Predict/
-├── run.py                          # Main entry point
-├── web_application/
-│   ├── app.py                      # Flask app initialization
-│   ├── auth.py                     # Authentication routes
-│   ├── main.py                     # Main routes
-│   ├── models.py                   # Database models
-│   ├── models/                     # Pre-trained ML models
-│   │   ├── *_disease_classifier.keras    # Disease classifiers
-│   │   ├── plant_identifier.pt     # Plant ID model
-│   │   ├── yolo_plant_detector.pt  # YOLO detector
-│   │   └── *_class_indices.json    # Class mappings
-│   ├── growth_guides/              # Plant care guides (JSON)
-│   ├── recommendations/            # Disease recommendations (JSON)
-│   ├── static/                     # CSS, JS, images
-│   ├── templates/                  # HTML templates
-│   └── instance/                   # Instance configuration
-└── README.md
-```
-
 ## Installation
 
 1. Clone the repository:
@@ -62,6 +39,12 @@ Plant_Growth_Predict/
 3. Install dependencies:
    ```bash
    pip install -r web_application/req.txt
+   ```
+
+4. Set up environment variables:
+   Create a `.env` file in the root directory and add your Groq API key:
+   ```
+   GROQ_API_KEY="your_groq_api_key_here"
    ```
 
 ## Running the Application
@@ -87,33 +70,7 @@ Plant_Growth_Predict/
 
 ## Supported Plants
 
-- Apple
-- Capsicum (Bell Pepper)
-- Cherry
-- Corn
-- Grape
-- Peach
-- Potato
-- Rice
-- Strawberry
-- Tomato
-
-## Models
-
-The application uses pre-trained deep learning models:
-
-- **Disease Classification**: Keras models trained for multi-class disease detection per plant type
-- **Plant Detection**: YOLOv8 for object detection
-- **Plant Identification**: PyTorch model for plant species identification
-
-## API Endpoints
-
-- `POST /predict_leaf` - Classify leaf disease
-- `POST /predict_full_plant` - Full plant analysis
-- `GET /guides` - Plant care guides
-- `GET /dashboard` - User dashboard
-- `POST /login` - User authentication
-- `POST /signup` - User registration
+Apple, Capsicum (Bell Pepper), Cherry, Corn, Grape, Peach, Potato, Rice, Strawberry, Tomato.
 
 ## Contributing
 
@@ -128,11 +85,3 @@ Contributions are welcome! Please follow these steps:
 ## License
 
 This project is licensed under the MIT License - see the LICENSE file for details.
-
-## Contact
-
-For questions or support, please contact [your-email@example.com](mailto:your-email@example.com)
-
----
-
-**Last Updated**: February 2026
